@@ -1,0 +1,11 @@
+# Copy this file to db.properties and fill in your local MySQL credentials.
+# db.properties is listed in .gitignore so your real password is never committed.
+
+db.url=jdbc:mysql://127.0.0.1:3306/VehicleServiceCenter
+db.user=root
+db.password=YOUR_MYSQL_PASSWORD
+
+# Optional local overrides for the dashboard login & background image
+admin.user=admin
+admin.password=1234
+# dashboard.bg=path/to/background.jpg

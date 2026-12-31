@@ -1,0 +1,28 @@
+# Compiled Java bytecode
+bin/
+*.class
+
+# Packaged archives and local dependencies
+*.jar
+*.war
+*.ear
+
+# Local configuration & secrets
+.env
+db.properties
+config.properties
+
+# IDE metadata with machine-specific paths
+.classpath
+.metadata/
+.recommenders/
+.vscode/
+
+# Logs and temporary files
+*.log
+hs_err_pid*
+
+# OS files
+Thumbs.db
+Desktop.ini
+.DS_Store
